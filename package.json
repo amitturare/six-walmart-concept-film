@@ -1,0 +1,1 @@
+{"name":"six-concept-film","private":true,"type":"module","scripts":{"render":"node render.mjs"},"dependencies":{"playwright-core":"^1.66.1","three":"^0.188.0"}}
